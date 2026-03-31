@@ -1,1 +1,1 @@
-Esse repositório é dedica para skills que utilizo!
+Esse repositório é dedicado para skills que EU utilizo!
